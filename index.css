@@ -1,0 +1,100 @@
+.toolpit1:hover{
+    background-color: green;
+    color: black;
+    font-size:xx-large;
+    cursor: pointer;
+ 
+   }
+   .toolpit2:hover{
+    background-color: rgb(112, 207, 48);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit3:hover{
+    background-color: rgb(188, 18, 41);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit4:hover{
+    background-color: rgb(203, 189, 189);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit5:hover{
+    background-color: rgb(73, 73, 60);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   
+   .toolpit7:hover{
+    background-color: rgb(46, 62, 56);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit8:hover{
+    background-color: rgb(106, 7, 47);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit9:hover{
+    background-color: blue;
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit10:hover{
+    background-color: rgb(58, 198, 19);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit11:hover{
+    background-color: rgb(212, 209, 19);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit12:hover{
+    background-color: rgb(124, 17, 61);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit13:hover{
+    background-color: rgb(183, 155, 165);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit14:hover{
+    background-color: rgb(143, 176, 50);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit15:hover{
+    background-color: rgb(19, 186, 215);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+   }
+   .toolpit16:hover{
+    background-color: rgb(240, 98, 9);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+     transform:scale(0.1);
+   }
+   .toolpit17:hover{
+    background-color: rgb(177, 116, 152);
+    color: black;
+    font-size:xx-large;
+    cursor:pointer;
+  
+   }
